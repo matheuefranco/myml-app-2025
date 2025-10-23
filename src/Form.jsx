@@ -49,7 +49,7 @@ function Form() {
 
   return (
     <div>
-    <div className=" container d-flex flex-column justify-content-center align-items-center min-vh-100">
+    <div className=" container">
       <h1 className="mb-4">Sistema de Predição</h1>
     </div>
     <div >
